@@ -1,0 +1,1 @@
+# richost-core-tech
